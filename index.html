@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#0e081a" />
+  <title>Ophel.IA — Tarô</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1 class="brand">Ophel<span>.IA</span></h1>
+      <p class="subtitle">Consulte os arcanos e revele sua leitura</p>
+    </header>
+
+    <main class="table">
+      <p id="status-msg" class="status-msg">
+        Concentre-se na sua questão e faça sua pergunta abaixo.
+      </p>
+
+      <section class="cards-grid" aria-label="Cartas sorteadas">
+        <button class="card-slot" data-index="0" disabled aria-label="Carta 1: Situação">
+          <div class="card-frame">
+            <img src="PixelTarot/CardBacks_edited.jpg" alt="Verso da carta 1" class="pixel-art" />
+          </div>
+          <span class="card-position">Situação</span>
+          <span class="card-name"></span>
+        </button>
+
+        <button class="card-slot" data-index="1" disabled aria-label="Carta 2: Desafio">
+          <div class="card-frame">
+            <img src="PixelTarot/CardBacks_edited.jpg" alt="Verso da carta 2" class="pixel-art" />
+          </div>
+          <span class="card-position">Desafio</span>
+          <span class="card-name"></span>
+        </button>
+
+        <button class="card-slot" data-index="2" disabled aria-label="Carta 3: Conselho">
+          <div class="card-frame">
+            <img src="PixelTarot/CardBacks_edited.jpg" alt="Verso da carta 3" class="pixel-art" />
+          </div>
+          <span class="card-position">Conselho</span>
+          <span class="card-name"></span>
+        </button>
+      </section>
+    </main>
+
+    <footer class="prompt-area">
+      <form id="consult-form" class="prompt-form">
+        <textarea
+          id="question-input"
+          rows="2"
+          maxlength="300"
+          placeholder="Qual orientação você busca hoje?"
+          required
+        ></textarea>
+        <button type="submit" id="submit-btn">Consultar as Cartas</button>
+      </form>
+    </footer>
+  </div>
+
+  <!-- Modal em tela cheia ao clicar em uma carta -->
+  <div id="card-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-content">
+      <span id="modal-position" class="modal-position"></span>
+      <h2 id="modal-title" class="modal-title"></h2>
+      <div class="modal-image-wrap">
+        <img id="modal-img" src="" alt="" />
+      </div>
+      <p id="modal-interpretation" class="modal-interpretation"></p>
+      <span class="modal-hint">Toque em qualquer lugar para fechar</span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

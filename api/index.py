@@ -6,7 +6,7 @@ from pydantic import BaseModel, Field
 app = FastAPI(title="Ophel.IA API")
 
 # Lê automaticamente a variável de ambiente GEMINI_API_KEY configurada na Vercel
-client = genai.Client()
+client = genai.Client(http_options=types.HttpOptions(api_version="v1beta"))
 
 SYSTEM_PROMPT = """
 Você é Ophel.IA, uma cartomante mística, acolhedora, sensível e levemente enigmática.

@@ -78,7 +78,7 @@ def consultar_cartas(payload: ConsultRequest):
                 resultado.carta_3,
             ]
         )
-   except Exception as exc:
+    except Exception as exc:
         print("ERRO GEMINI:", repr(exc))
         raise HTTPException(
             status_code=502,

@@ -4,22 +4,20 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <meta name="theme-color" content="#0e081a" />
-  <title>Ophel.IA — Tarô</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <title>Ophel.IA</title>
+  
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <div class="app">
     <header class="header">
       <h1 class="brand">Ophel<span>.IA</span></h1>
-      <p class="subtitle">Consulte os arcanos e revele sua leitura</p>
+      <p class="subtitle">Prefeitura Municipal de Hameleto/RJ</p>
     </header>
 
     <main class="table">
       <p id="status-msg" class="status-msg">
-        Concentre-se na sua questão e faça sua pergunta abaixo.
+        Deixe as cartas decifrarem seu destino.
       </p>
 
       <section class="cards-grid" aria-label="Cartas sorteadas">
@@ -53,12 +51,12 @@
       <form id="consult-form" class="prompt-form">
         <textarea
           id="question-input"
-          rows="2"
+          rows="4"
           maxlength="300"
           placeholder="Qual orientação você busca hoje?"
           required
         ></textarea>
-        <button type="submit" id="submit-btn">Consultar as Cartas</button>
+        <button type="submit" id="submit-btn">O que dizem as cartas?</button>
       </form>
     </footer>
   </div>
@@ -77,5 +75,6 @@
   </div>
 
   <script src="script.js"></script>
+
 </body>
 </html>

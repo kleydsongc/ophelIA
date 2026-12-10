@@ -151,11 +151,11 @@ form.addEventListener("submit", async (event) => {
     });
 
     statusMsg.classList.add("ready");
-    statusMsg.textContent = "Leitura pronta. Toque em cada carta para revelar a mensagem.";
+    statusMsg.textContent = "Toque em uma carta para revelar seu significado.";
   } catch (error) {
-    statusMsg.textContent = "Ocorreu um erro ao conectar com o oráculo. Tente novamente.";
+    statusMsg.textContent = "Forças ocultas impedem a leitura das cartas. Tente novamente.";
     currentReading.forEach((item) => {
-      item.interpretation = "Não foi possível carregar a interpretação desta carta.";
+      item.interpretation = "Forças ocultas impedem a leitura dessa carta.";
     });
   } finally {
     cardSlots.forEach((slot) => slot.classList.remove("loading"));
